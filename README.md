@@ -28,9 +28,5 @@
 </p>
 
 <p align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=12171479062&count=3&unique=true" alt="Spotify recently played" />
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=amanzainal&style=flat-square&base=10000&abbreviated=true" alt="Profile views" />
 </p>
